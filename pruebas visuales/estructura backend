@@ -1,0 +1,67 @@
+backend/
+│
+├── 📁 src/
+│   │
+│   ├── 📄 server.js                     ← Punto de entrada
+│   │
+│   ├── 📁 config/                       ← Configuraciones
+│   │   ├── 📄 database.js
+│   │   ├── 📄 jwt.js
+│   │   └── 📄 email.js
+│   │
+│   ├── 📁 controllers/                  ← Lógica de negocio
+│   │   ├── 📄 authController.js
+│   │   ├── 📄 taskController.js
+│   │   ├── 📄 clientController.js
+│   │   ├── 📄 invoiceController.js
+│   │   ├── 📄 workerController.js
+│   │   └── 📄 calendarController.js
+│   │
+│   ├── 📁 models/                       ← Modelos de datos
+│   │   ├── 📄 User.js
+│   │   ├── 📄 Task.js
+│   │   ├── 📄 Client.js
+│   │   ├── 📄 Invoice.js
+│   │   ├── 📄 Worker.js
+│   │   ├── 📄 Comment.js
+│   │   └── 📄 Event.js
+│   │
+│   ├── 📁 routes/                       ← Endpoints API
+│   │   ├── 📄 authRoutes.js
+│   │   ├── 📄 taskRoutes.js
+│   │   ├── 📄 clientRoutes.js
+│   │   ├── 📄 invoiceRoutes.js
+│   │   ├── 📄 workerRoutes.js
+│   │   └── 📄 calendarRoutes.js
+│   │
+│   ├── 📁 middleware/                   ← Middleware
+│   │   ├── 📄 auth.js                   ← Verificar JWT
+│   │   ├── 📄 validation.js             ← Validar datos
+│   │   ├── 📄 errorHandler.js           ← Manejar errores
+│   │   ├── 📄 rateLimit.js              ← Limitar peticiones
+│   │   └── 📄 upload.js                 ← Subir archivos
+│   │
+│   ├── 📁 services/                     ← Servicios externos
+│   │   ├── 📄 emailService.js
+│   │   ├── 📄 pdfService.js
+│   │   ├── 📄 gmailAPI.js
+│   │   ├── 📄 calendarAPI.js
+│   │   └── 📄 stripeService.js
+│   │
+│   └── 📁 utils/                        ← Utilidades
+│       ├── 📄 logger.js
+│       ├── 📄 crypto.js
+│       └── 📄 validators.js
+│
+├── 📁 tests/                            ← Pruebas
+│   ├── 📁 unit/
+│   └── 📁 integration/
+│
+├── 📁 uploads/                          ← Archivos subidos
+├── 📁 logs/                             ← Logs del servidor
+│
+├── 📄 .env                              ← Variables de entorno (NO SUBIR)
+├── 📄 .env.example                      ← Ejemplo
+├── 📄 .gitignore
+├── 📄 package.json
+└── 📄 README.md

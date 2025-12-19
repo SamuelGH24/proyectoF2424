@@ -1,0 +1,182 @@
+Sistema de Gestión Legal y Laboral
+Descripción General
+Sistema integral para gestionar consultas legales, asuntos laborales, facturación y seguimiento de clientes en un despacho jurídico.
+
+1. MÓDULO DE GESTIÓN DE TAREAS
+1.1 Creación de Tareas
+El sistema debe permitir crear tareas de dos maneras:
+Método Manual:
+
+Felipe puede crear tareas directamente desde el sistema
+Ejemplo: "Después de una reunión, crear tarea: elaborar contratos de trabajo"
+
+Método Automático:
+
+Convertir correos electrónicos y mensajes de WhatsApp en tareas automáticamente
+Integración con bandeja de entrada para detectar solicitudes
+
+1.2 Categorías de Tareas
+
+Consultas generales
+Elaboración de documentos legales
+Descargos o despidos
+Reuniones estratégicas
+Diagnósticos organizacionales
+Capacitaciones
+
+1.3 Propiedades de Cada Tarea
+
+Nombre de la empresa/cliente
+Tipo de servicio
+Tiempo límite
+Opción de revisión previa (Si/No)
+Estado de control
+Trabajador asignado
+Registro de acciones realizadas
+
+
+2. MÓDULO CRM (GESTIÓN DE CLIENTES)
+2.1 Sistema de Tickets
+
+Cada solicitud del cliente genera un ticket automático
+Ejemplo: "Cliente quiere asesoría sobre contratación → Ticket #001"
+Asignación automática o manual a abogados disponibles
+
+2.2 Perfil del Cliente
+Cada cliente debe tener:
+
+Foto de perfil
+Información de contacto
+Nivel de consulta (básico, intermedio, premium)
+Historial de servicios
+Estadísticas de uso
+Resumen anual: qué servicios ha usado y cuáles le faltan
+
+2.3 Gestión de Trabajadores
+
+Felipe puede añadir, editar o eliminar trabajadores
+Asignar capacidades y especialidades
+Reasignar tareas entre trabajadores
+
+2.4 Integración con Herramientas
+
+Gmail: Sincronización de correos
+Calendarios: Google Calendar / Outlook
+Seguimiento automático de comunicaciones
+
+
+3. MÓDULO DE FACTURACIÓN Y COBROS
+3.1 Facturación Anticipada
+
+Sistema de cobro mensual anticipado
+Generación automática de facturas al inicio de mes
+Envío automático por correo electrónico
+
+3.2 Control de Pagos
+Estados posibles:
+
+Pendiente de pago
+Facturado
+Pagado
+Vencido
+
+Funcionalidades:
+
+Verificación automática de pagos recibidos
+Notificaciones a Felipe cuando llega un pago
+Registro histórico de todos los pagos
+Alertas de límites de tiempo para pagos pendientes
+
+3.3 Notificaciones Automáticas
+
+Recordatorios de pago a clientes
+Alertas de facturas vencidas
+Confirmaciones de pago recibido
+
+
+4. PORTAL DEL CLIENTE
+4.1 Acceso Personal
+Cada cliente puede ingresar y ver:
+
+Estado de sus consultas en tiempo real
+Abogados asignados a sus casos
+Documentos generados
+Historial de servicios
+Facturas y estados de pago
+
+4.2 Interacción
+
+Dejar comentarios en sus consultas
+Subir documentos relacionados
+Solicitar nuevos servicios
+Ver calendario de reuniones programadas
+
+
+5. CARACTERÍSTICAS ADICIONALES
+5.1 Calendario Integrado
+
+Visualización de todas las tareas con fecha límite
+Reuniones programadas con clientes
+Sincronización bidireccional con calendarios externos
+
+5.2 Registro de Acciones
+
+Bitácora completa de cada tarea
+Quién hizo qué y cuándo
+Comentarios internos del equipo
+
+5.3 Resumen Anual del Cliente
+
+Dashboard con estadísticas del año
+Servicios utilizados vs. servicios contratados
+Análisis de frecuencia de consultas
+Recomendaciones de servicios adicionales
+
+5.4 Interfaz Atractiva
+
+Diseño moderno y profesional
+Protección de software (seguridad de datos)
+Responsive (funciona en móvil, tablet y desktop)
+
+
+6. SEGURIDAD Y PROTECCIÓN
+
+Autenticación segura para clientes y trabajadores
+Encriptación de datos sensibles
+Backups automáticos
+Control de accesos por roles:
+
+Administrador (Felipe): acceso total
+Trabajadores: acceso a sus tareas asignadas
+Clientes: acceso solo a su información
+
+
+
+
+7. FLUJO DE TRABAJO EJEMPLO
+Escenario: Nuevo cliente solicita elaboración de contrato
+
+Cliente envía correo a info@bufete.com
+Sistema detecta correo y crea ticket automático
+Felipe recibe notificación
+Felipe asigna ticket a trabajador disponible
+Trabajador recibe notificación y acepta tarea
+Se establece fecha límite (ej: 5 días)
+Trabajador elabora documento
+Opción de revisión previa activada → Felipe revisa
+Felipe aprueba documento
+Sistema envía documento al cliente vía correo
+Cliente puede ver estado en su portal
+Se genera factura del servicio
+Sistema verifica pago y actualiza estado
+Acción registrada en historial del cliente
+
+
+TECNOLOGÍAS SUGERIDAS
+
+Backend: Node.js / Python
+Base de datos: PostgreSQL / MongoDB
+Frontend: React / Vue.js
+Integraciones: Gmail API, Google Calendar API, WhatsApp Business API
+Hosting: AWS / Google Cloud
+Seguridad: SSL, autenticación JWT, encriptación AES

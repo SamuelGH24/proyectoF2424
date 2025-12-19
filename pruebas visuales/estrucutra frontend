@@ -1,0 +1,130 @@
+legal-management-system/
+│
+├── 📁 public/
+│   ├── 📄 index.html                    ← ÚNICO archivo HTML (carcasa)
+│   ├── favicon.ico
+│   └── robots.txt
+│
+├── 📁 src/
+│   │
+│   ├── 📄 App.jsx                       ← Componente raíz
+│   ├── 📄 main.jsx                      ← Punto de entrada
+│   ├── 📄 routes.jsx                    ← Configuración de rutas
+│   │
+│   ├── 📁 pages/                        ← Vistas completas (1 por "página")
+│   │   ├── 📄 Login.jsx                 ← Vista de login
+│   │   ├── 📄 Dashboard.jsx             ← Vista dashboard
+│   │   ├── 📄 TasksPage.jsx             ← Vista de tareas
+│   │   ├── 📄 TaskDetail.jsx            ← Detalle de tarea
+│   │   ├── 📄 ClientsPage.jsx           ← Vista de clientes
+│   │   ├── 📄 ClientDetail.jsx          ← Detalle de cliente
+│   │   ├── 📄 InvoicesPage.jsx          ← Vista de facturas
+│   │   ├── 📄 CalendarPage.jsx          ← Vista de calendario
+│   │   ├── 📄 SettingsPage.jsx          ← Configuración
+│   │   ├── 📄 WorkersPage.jsx           ← Gestión de trabajadores
+│   │   └── 📄 ClientPortal.jsx          ← Portal del cliente
+│   │
+│   ├── 📁 components/                   ← Componentes reutilizables
+│   │   │
+│   │   ├── 📁 Layout/                   ← Estructura general
+│   │   │   ├── 📄 Header.jsx
+│   │   │   ├── 📄 Sidebar.jsx
+│   │   │   ├── 📄 Navigation.jsx
+│   │   │   ├── 📄 Footer.jsx
+│   │   │   └── 📄 MainLayout.jsx
+│   │   │
+│   │   ├── 📁 Dashboard/                ← Componentes del dashboard
+│   │   │   ├── 📄 StatsCard.jsx
+│   │   │   ├── 📄 RecentTasks.jsx
+│   │   │   ├── 📄 TeamOverview.jsx
+│   │   │   └── 📄 QuickActions.jsx
+│   │   │
+│   │   ├── 📁 Tasks/                    ← Componentes de tareas
+│   │   │   ├── 📄 TasksTable.jsx
+│   │   │   ├── 📄 TaskCard.jsx
+│   │   │   ├── 📄 TaskForm.jsx
+│   │   │   ├── 📄 TaskFilters.jsx
+│   │   │   ├── 📄 TaskStatusBadge.jsx
+│   │   │   └── 📄 TaskComments.jsx
+│   │   │
+│   │   ├── 📁 Clients/                  ← Componentes de clientes
+│   │   │   ├── 📄 ClientCard.jsx
+│   │   │   ├── 📄 ClientForm.jsx
+│   │   │   ├── 📄 ClientStats.jsx
+│   │   │   └── 📄 ClientHistory.jsx
+│   │   │
+│   │   ├── 📁 Invoices/                 ← Componentes de facturas
+│   │   │   ├── 📄 InvoiceTable.jsx
+│   │   │   ├── 📄 InvoiceForm.jsx
+│   │   │   ├── 📄 PaymentStatus.jsx
+│   │   │   └── 📄 InvoicePDF.jsx
+│   │   │
+│   │   ├── 📁 Workers/                  ← Componentes de trabajadores
+│   │   │   ├── 📄 WorkerCard.jsx
+│   │   │   ├── 📄 WorkerForm.jsx
+│   │   │   └── 📄 WorkerAssignment.jsx
+│   │   │
+│   │   ├── 📁 Calendar/                 ← Componentes de calendario
+│   │   │   ├── 📄 CalendarView.jsx
+│   │   │   ├── 📄 EventModal.jsx
+│   │   │   └── 📄 DatePicker.jsx
+│   │   │
+│   │   └── 📁 UI/                       ← Componentes UI generales
+│   │       ├── 📄 Button.jsx
+│   │       ├── 📄 Input.jsx
+│   │       ├── 📄 Select.jsx
+│   │       ├── 📄 Modal.jsx
+│   │       ├── 📄 Table.jsx
+│   │       ├── 📄 Card.jsx
+│   │       ├── 📄 Badge.jsx
+│   │       ├── 📄 Loading.jsx
+│   │       ├── 📄 Tooltip.jsx
+│   │       ├── 📄 Dropdown.jsx
+│   │       └── 📄 Toast.jsx
+│   │
+│   ├── 📁 services/                     ← Lógica de negocio y API
+│   │   ├── 📄 api.js                    ← Cliente HTTP (Axios)
+│   │   ├── 📄 authService.js            ← Autenticación
+│   │   ├── 📄 taskService.js            ← CRUD de tareas
+│   │   ├── 📄 clientService.js          ← CRUD de clientes
+│   │   ├── 📄 invoiceService.js         ← CRUD de facturas
+│   │   ├── 📄 workerService.js          ← CRUD de trabajadores
+│   │   ├── 📄 calendarService.js        ← Gestión de calendario
+│   │   ├── 📄 emailService.js           ← Envío de emails
+│   │   └── 📄 storageService.js         ← LocalStorage/SessionStorage
+│   │
+│   ├── 📁 hooks/                        ← Custom React Hooks
+│   │   ├── 📄 useAuth.js                ← Hook de autenticación
+│   │   ├── 📄 useTasks.js               ← Hook para tareas
+│   │   ├── 📄 useClients.js             ← Hook para clientes
+│   │   ├── 📄 useInvoices.js            ← Hook para facturas
+│   │   ├── 📄 useModal.js               ← Hook para modales
+│   │   └── 📄 useDebounce.js            ← Hook para debounce
+│   │
+│   ├── 📁 context/                      ← Context API (Estado global)
+│   │   ├── 📄 AuthContext.jsx           ← Estado de autenticación
+│   │   ├── 📄 TaskContext.jsx           ← Estado de tareas
+│   │   ├── 📄 ThemeContext.jsx          ← Tema (dark/light)
+│   │   └── 📄 NotificationContext.jsx   ← Notificaciones
+│   │
+│   ├── 📁 utils/                        ← Funciones auxiliares
+│   │   ├── 📄 constants.js              ← Constantes globales
+│   │   ├── 📄 formatters.js             ← Formateo de datos
+│   │   ├── 📄 validators.js             ← Validaciones
+│   │   ├── 📄 dateUtils.js              ← Utilidades de fechas
+│   │   ├── 📄 stringUtils.js            ← Utilidades de strings
+│   │   └── 📄 errorHandler.js           ← Manejo de errores
+│   │
+│   └── 📁 styles/                       ← Estilos
+│       ├── 📄 globals.css               ← Estilos globales
+│       ├── 📄 variables.css             ← Variables CSS
+│       └── 📄 tailwind.css              ← Configuración Tailwind
+│
+├── 📄 .env                              ← Variables de entorno (NO SUBIR)
+├── 📄 .env.example                      ← Ejemplo de variables
+├── 📄 .gitignore                        ← Archivos a ignorar
+├── 📄 package.json                      ← Dependencias
+├── 📄 vite.config.js                    ← Configuración de Vite
+├── 📄 tailwind.config.js                ← Configuración de Tailwind
+├── 📄 eslint.config.js                  ← Linter
+└── 📄 README.md                         ← Documentación
